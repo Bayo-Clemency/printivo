@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+   
+   
+}
+
+.nav-1 {
+    display: flex;
+    padding: 15px 0 10px 100px;
+    gap: 30px;
+    color: lab(49.56% -1.27 -7.29);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    background: #f7f6f4;
+}
+
+.nav-1txt-1 ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+    margin: 0px 315px 0px 20px;
+     background: #f7f6f4;
+}
+
+.nav-1txt-1 ul a {
+    text-decoration: none;
+    color: lab(49.56% -1.27 -7.29);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+     background: #f7f6f4;
+}
+
+.nav-1txt-2 ul a {
+    text-decoration: none;
+    color: #1da4f2;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+     background: #f7f6f4
+}
+
+.nav-1txt-2 ul {
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+     background: #f7f6f4;
+}
+
+button {
+    border: 0.5px solid lab(49.56% -1.27 -7.29);
+    border-radius: 20px;
+     background: #f7f6f4;
+}
+
+.nav-1btn-1 {
+    margin-right: 20px;
+    color: lab(49.56% -1.27 -7.29);
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 10px;
+     background: #f7f6f4
+}
+
+.nav-1btn-2 {
+    margin-right: 20px;
+    color: lab(49.56% -1.27 -7.29);
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 10px;
+     background: #f7f6f4;
+}
+.sec-1{
+    background: #ece8d9;
+}
+.sec-1 nav{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    padding-top: 20px;
+}
+.sec-1 nav img{
+    margin: 20px 150px;
+}
+.sec-1 nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0px 100px 0 150px;
+    
+}
+
+.sec-1 nav ul a {
+    text-decoration: none;
+    color: lab(49.56% -1.27 -7.29);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+
+}
+
+.sec-1card{
+    background: #ece8d9;
+}
+.sec-1 .card-2 h1{
+    font-size: 60px;
+    color: #384a62;
+    font-family: playfair display;
+    font-style: serif;
+    font-weight: 700;
+}
+.sec-1 .card-2 h2{
+    font-size: 20px;
+    color: #708095;
+    padding-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:600;
+    padding: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 50px;
+    
+}
+.sec-1 .card-2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    color: #384a62;
+    font-size: 14px;
+    padding: 10px;
+}
+.sec-1 .card-2 input{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: gray-blue;
+    font-size: 14px;
+    width: 600px;
+    height: 80px;
+    
+}
+
+.sec-1 .card-2{
+    display: flex;
+    gap: 500px;
+    margin: 50px 20px 50px 150px;
+    padding: 10px 0 100px 0;
+    
+}
+.sec-1 .card-2 img {
+    width: 500px;
+    height: 300px;
+}
+.sec-1 .card-2 div{
+   width: 500px
+    
+}
